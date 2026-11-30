@@ -1,0 +1,72 @@
+{
+  "feature_dim": 40,
+  "total_samples": 4151,
+  "esc50_stats": {
+    "files_read": 600,
+    "windows_kept": 2821,
+    "windows_rejected_silent": 179,
+    "errors": 0
+  },
+  "drone_stats": {
+    "files_read": 1332,
+    "clips_kept": 1330,
+    "clips_rejected_silent": 2,
+    "clips_rejected_duplicate": 0,
+    "errors": 0
+  },
+  "splits": {
+    "train": {
+      "total_samples": 2503,
+      "unique_groups": 294,
+      "class_counts": {
+        "0": 594,
+        "1": 530,
+        "2": 565,
+        "3": 814
+      },
+      "drone_subgroups": {
+        "bebop_1": 466,
+        "membo_1": 348
+      }
+    },
+    "val": {
+      "total_samples": 830,
+      "unique_groups": 98,
+      "class_counts": {
+        "0": 199,
+        "1": 177,
+        "2": 189,
+        "3": 265
+      },
+      "drone_subgroups": {
+        "bebop_1": 150,
+        "membo_1": 115
+      }
+    },
+    "test": {
+      "total_samples": 818,
+      "unique_groups": 95,
+      "class_counts": {
+        "0": 200,
+        "1": 178,
+        "2": 189,
+        "3": 251
+      },
+      "drone_subgroups": {
+        "bebop_1": 50,
+        "membo_1": 201
+      }
+    }
+  },
+  "leakage_checks": {
+    "group_disjoint_verified": true,
+    "scaler_applied_pre_split": false,
+    "synthetic_samples_added": 0,
+    "unknown_folder_excluded": true,
+    "binary_duplicate_folder_excluded": true
+  },
+  "artifacts": {
+    "manifest_csv": "C:\\AeroSentry_Final\\artifacts\\manifests\\acoustic_manifest.csv",
+    "features_npz": "C:\\AeroSentry_Final\\artifacts\\processed\\acoustic_features_v2.npz"
+  }
+}

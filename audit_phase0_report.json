@@ -1,0 +1,185 @@
+{
+  "root_dir": "C:\\AeroSentry_Final",
+  "environment": {
+    "os": "Windows-10-10.0.26200-SP0",
+    "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+    "executable": "C:\\AeroSentry_Final\\venv\\Scripts\\python.exe",
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "librosa": "0.11.0",
+      "soundfile": "0.14.0",
+      "PIL": "12.3.0",
+      "cv2": "NOT AVAILABLE (ModuleNotFoundError)",
+      "matplotlib": "3.10.9",
+      "seaborn": "0.13.2",
+      "tensorflow": "2.15.0",
+      "torch": "NOT AVAILABLE (ModuleNotFoundError)",
+      "onnxruntime": "NOT AVAILABLE (ModuleNotFoundError)",
+      "serial": "3.5"
+    },
+    "gpu_status": {
+      "torch_error": "No module named 'torch'",
+      "tf_gpus": []
+    }
+  },
+  "root_files": [
+    ".vscode",
+    "0_audit_environment_and_datasets.py",
+    "1_prepare_datasets.py",
+    "2_train_and_export.py",
+    "3_verify_stm32_and_ekf.py",
+    "4_verify_fpga_dsp.py",
+    "5_live_demo_dashboard.py",
+    "6_advanced_benchmark_suite.py",
+    "aerosentry_serial_studio.json",
+    "audit_phase0_report.json",
+    "datasets",
+    "firmware",
+    "fpga",
+    "models",
+    "results",
+    "venv"
+  ],
+  "datasets": {
+    "ESC-50": {
+      "exists": true,
+      "total_files": 2040,
+      "total_size_mb": 1458.97,
+      "extensions": {
+        ".wav": 2000,
+        "<no_ext>": 14,
+        ".sample": 14,
+        ".yml": 2,
+        ".gif": 1,
+        ".ini": 1,
+        ".md": 1,
+        ".txt": 1,
+        ".idx": 1,
+        ".pack": 1,
+        ".rev": 1,
+        ".xlsx": 1,
+        ".csv": 1,
+        ".py": 1
+      },
+      "subfolders": {
+        ".": 6,
+        ".circleci": 1,
+        ".git": 6,
+        ".git\\hooks": 14,
+        ".git\\info": 1,
+        ".git\\logs": 1,
+        ".git\\logs\\refs\\heads": 1,
+        ".git\\logs\\refs\\remotes\\origin": 1,
+        ".git\\objects\\pack": 3,
+        ".git\\refs\\heads": 1,
+        ".git\\refs\\remotes\\origin": 1,
+        ".github": 1,
+        "audio": 2000,
+        "meta": 2,
+        "tests": 1
+      },
+      "audio_sample_check": {
+        "checked": 15,
+        "failed": 0,
+        "sample_rates": {
+          "44100": 15
+        },
+        "errors": [],
+        "total_audio_files_found": 2000,
+        "duration_min_sec": 5.0,
+        "duration_max_sec": 5.0
+      }
+    },
+    "DroneAudioDataset": {
+      "exists": true,
+      "total_files": 23438,
+      "total_size_mb": 1009.67,
+      "extensions": {
+        ".wav": 23408,
+        ".sample": 14,
+        "<no_ext>": 11,
+        ".md": 2,
+        ".idx": 1,
+        ".pack": 1,
+        ".rev": 1
+      },
+      "subfolders": {
+        ".": 2,
+        ".git": 5,
+        ".git\\hooks": 14,
+        ".git\\info": 1,
+        ".git\\logs": 1,
+        ".git\\logs\\refs\\heads": 1,
+        ".git\\logs\\refs\\remotes\\origin": 1,
+        ".git\\objects\\pack": 3,
+        ".git\\refs\\heads": 1,
+        ".git\\refs\\remotes\\origin": 1,
+        "Binary_Drone_Audio\\unknown": 10372,
+        "Binary_Drone_Audio\\yes_drone": 1332,
+        "Multiclass_Drone_Audio\\bebop_1": 666,
+        "Multiclass_Drone_Audio\\membo_1": 666,
+        "Multiclass_Drone_Audio\\unknown": 10372
+      },
+      "audio_sample_check": {
+        "checked": 15,
+        "failed": 0,
+        "sample_rates": {
+          "16000": 15
+        },
+        "errors": [],
+        "total_audio_files_found": 23408,
+        "duration_min_sec": 0.96,
+        "duration_max_sec": 1.024
+      }
+    },
+    "DIAT-uSAT_dataset": {
+      "exists": true,
+      "total_files": 10,
+      "total_size_mb": 943.76,
+      "extensions": {
+        ".zip": 10
+      },
+      "subfolders": {
+        ".": 10
+      },
+      "image_sample_check": {
+        "checked": 0,
+        "failed": 0,
+        "shapes_modes": {},
+        "errors": [],
+        "total_image_files_found": 0
+      }
+    }
+  },
+  "legacy_npz": {
+    "exists": true,
+    "keys": [
+      "X",
+      "y"
+    ],
+    "X": {
+      "shape": [
+        3300,
+        64
+      ],
+      "dtype": "float32",
+      "nan_count": 0
+    },
+    "y": {
+      "shape": [
+        3300
+      ],
+      "dtype": "int32",
+      "nan_count": 0
+    },
+    "class_counts": {
+      "0": 1000,
+      "1": 750,
+      "2": 750,
+      "3": 800
+    }
+  }
+}

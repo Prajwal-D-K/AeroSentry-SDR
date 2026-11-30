@@ -1,0 +1,865 @@
+{
+  "experiment_group": "PHASE3_ACOUSTIC_V2",
+  "seed": 42,
+  "dataset_manifest_sha256": "639b7f2323b8cbe8fb9c84e2bdef01bc0dc799eb6e60a277b6206f58b6bceee5",
+  "models": {
+    "EXP_BASE_MAJORITY": {
+      "val": {
+        "accuracy": 0.3193,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.121,
+        "weighted_f1": 0.1545,
+        "drone_roc_auc": 0.5,
+        "ece_10bin": 0.6807,
+        "multiclass_brier": 1.3614,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            199
+          ],
+          [
+            0,
+            0,
+            0,
+            177
+          ],
+          [
+            0,
+            0,
+            0,
+            189
+          ],
+          [
+            0,
+            0,
+            0,
+            265
+          ]
+        ],
+        "per_class": {
+          "Class 0: Ambient/Weather": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 199
+          },
+          "Class 1: Biological/Avian": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 177
+          },
+          "Class 2: Machinery/Vehicle": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 189
+          },
+          "Class 3: Multi-Rotor Drone": {
+            "precision": 0.3193,
+            "recall": 1.0,
+            "f1": 0.484,
+            "support": 265
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.3068,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.1174,
+        "weighted_f1": 0.1441,
+        "drone_roc_auc": 0.5,
+        "ece_10bin": 0.6932,
+        "multiclass_brier": 1.3863,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            200
+          ],
+          [
+            0,
+            0,
+            0,
+            178
+          ],
+          [
+            0,
+            0,
+            0,
+            189
+          ],
+          [
+            0,
+            0,
+            0,
+            251
+          ]
+        ],
+        "per_class": {
+          "Class 0: Ambient/Weather": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 200
+          },
+          "Class 1: Biological/Avian": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 178
+          },
+          "Class 2: Machinery/Vehicle": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 189
+          },
+          "Class 3: Multi-Rotor Drone": {
+            "precision": 0.3068,
+            "recall": 1.0,
+            "f1": 0.4696,
+            "support": 251
+          }
+        }
+      }
+    },
+    "EXP_BASE_LOGREG": {
+      "val": {
+        "accuracy": 0.741,
+        "balanced_accuracy": 0.7189,
+        "macro_f1": 0.7193,
+        "weighted_f1": 0.7378,
+        "drone_roc_auc": 0.9814,
+        "ece_10bin": 0.0796,
+        "multiclass_brier": 0.3549,
+        "confusion_matrix": [
+          [
+            143,
+            17,
+            32,
+            7
+          ],
+          [
+            23,
+            113,
+            34,
+            7
+          ],
+          [
+            38,
+            25,
+            108,
+            18
+          ],
+          [
+            4,
+            3,
+            7,
+            251
+          ]
+        ],
+        "per_class": {
+          "Class 0: Ambient/Weather": {
+            "precision": 0.6875,
+            "recall": 0.7186,
+            "f1": 0.7027,
+            "support": 199
+          },
+          "Class 1: Biological/Avian": {
+            "precision": 0.7152,
+            "recall": 0.6384,
+            "f1": 0.6746,
+            "support": 177
+          },
+          "Class 2: Machinery/Vehicle": {
+            "precision": 0.5967,
+            "recall": 0.5714,
+            "f1": 0.5838,
+            "support": 189
+          },
+          "Class 3: Multi-Rotor Drone": {
+            "precision": 0.8869,
+            "recall": 0.9472,
+            "f1": 0.9161,
+            "support": 265
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.6932,
+        "balanced_accuracy": 0.677,
+        "macro_f1": 0.6795,
+        "weighted_f1": 0.6958,
+        "drone_roc_auc": 0.9716,
+        "ece_10bin": 0.0813,
+        "multiclass_brier": 0.4034,
+        "confusion_matrix": [
+          [
+            109,
+            17,
+            64,
+            10
+          ],
+          [
+            10,
+            111,
+            55,
+            2
+          ],
+          [
+            28,
+            28,
+            120,
+            13
+          ],
+          [
+            10,
+            4,
+            10,
+            227
+          ]
+        ],
+        "per_class": {
+          "Class 0: Ambient/Weather": {
+            "precision": 0.6943,
+            "recall": 0.545,
+            "f1": 0.6106,
+            "support": 200
+          },
+          "Class 1: Biological/Avian": {
+            "precision": 0.6937,
+            "recall": 0.6236,
+            "f1": 0.6568,
+            "support": 178
+          },
+          "Class 2: Machinery/Vehicle": {
+            "precision": 0.4819,
+            "recall": 0.6349,
+            "f1": 0.5479,
+            "support": 189
+          },
+          "Class 3: Multi-Rotor Drone": {
+            "precision": 0.9008,
+            "recall": 0.9044,
+            "f1": 0.9026,
+            "support": 251
+          }
+        }
+      }
+    },
+    "EXP_BASE_RF": {
+      "val": {
+        "accuracy": 0.7952,
+        "balanced_accuracy": 0.7793,
+        "macro_f1": 0.7803,
+        "weighted_f1": 0.7931,
+        "drone_roc_auc": 0.9829,
+        "ece_10bin": 0.1024,
+        "multiclass_brier": 0.3156,
+        "confusion_matrix": [
+          [
+            163,
+            9,
+            20,
+            7
+          ],
+          [
+            28,
+            121,
+            21,
+            7
+          ],
+          [
+            19,
+            25,
+            129,
+            16
+          ],
+          [
+            8,
+            0,
+            10,
+            247
+          ]
+        ],
+        "per_class": {
+          "Class 0: Ambient/Weather": {
+            "precision": 0.7477,
+            "recall": 0.8191,
+            "f1": 0.7818,
+            "support": 199
+          },
+          "Class 1: Biological/Avian": {
+            "precision": 0.7806,
+            "recall": 0.6836,
+            "f1": 0.7289,
+            "support": 177
+          },
+          "Class 2: Machinery/Vehicle": {
+            "precision": 0.7167,
+            "recall": 0.6825,
+            "f1": 0.6992,
+            "support": 189
+          },
+          "Class 3: Multi-Rotor Drone": {
+            "precision": 0.8917,
+            "recall": 0.9321,
+            "f1": 0.9114,
+            "support": 265
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.7482,
+        "balanced_accuracy": 0.7375,
+        "macro_f1": 0.7379,
+        "weighted_f1": 0.746,
+        "drone_roc_auc": 0.9657,
+        "ece_10bin": 0.1046,
+        "multiclass_brier": 0.3614,
+        "confusion_matrix": [
+          [
+            142,
+            11,
+            26,
+            21
+          ],
+          [
+            12,
+            133,
+            31,
+            2
+          ],
+          [
+            18,
+            28,
+            115,
+            28
+          ],
+          [
+            14,
+            7,
+            8,
+            222
+          ]
+        ],
+        "per_class": {
+          "Class 0: Ambient/Weather": {
+            "precision": 0.7634,
+            "recall": 0.71,
+            "f1": 0.7358,
+            "support": 200
+          },
+          "Class 1: Biological/Avian": {
+            "precision": 0.743,
+            "recall": 0.7472,
+            "f1": 0.7451,
+            "support": 178
+          },
+          "Class 2: Machinery/Vehicle": {
+            "precision": 0.6389,
+            "recall": 0.6085,
+            "f1": 0.6233,
+            "support": 189
+          },
+          "Class 3: Multi-Rotor Drone": {
+            "precision": 0.8132,
+            "recall": 0.8845,
+            "f1": 0.8473,
+            "support": 251
+          }
+        }
+      }
+    },
+    "EXP_BASE_RBF_SVM": {
+      "val": {
+        "accuracy": 0.8133,
+        "balanced_accuracy": 0.7977,
+        "macro_f1": 0.7987,
+        "weighted_f1": 0.8108,
+        "drone_roc_auc": 0.9916,
+        "ece_10bin": 0.0649,
+        "multiclass_brier": 0.2727,
+        "confusion_matrix": [
+          [
+            161,
+            11,
+            18,
+            9
+          ],
+          [
+            20,
+            133,
+            19,
+            5
+          ],
+          [
+            23,
+            24,
+            127,
+            15
+          ],
+          [
+            3,
+            0,
+            8,
+            254
+          ]
+        ],
+        "per_class": {
+          "Class 0: Ambient/Weather": {
+            "precision": 0.7778,
+            "recall": 0.809,
+            "f1": 0.7931,
+            "support": 199
+          },
+          "Class 1: Biological/Avian": {
+            "precision": 0.7917,
+            "recall": 0.7514,
+            "f1": 0.771,
+            "support": 177
+          },
+          "Class 2: Machinery/Vehicle": {
+            "precision": 0.7384,
+            "recall": 0.672,
+            "f1": 0.7036,
+            "support": 189
+          },
+          "Class 3: Multi-Rotor Drone": {
+            "precision": 0.8975,
+            "recall": 0.9585,
+            "f1": 0.927,
+            "support": 265
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.7689,
+        "balanced_accuracy": 0.7567,
+        "macro_f1": 0.7561,
+        "weighted_f1": 0.7666,
+        "drone_roc_auc": 0.9817,
+        "ece_10bin": 0.0754,
+        "multiclass_brier": 0.3157,
+        "confusion_matrix": [
+          [
+            138,
+            16,
+            32,
+            14
+          ],
+          [
+            17,
+            137,
+            23,
+            1
+          ],
+          [
+            17,
+            31,
+            120,
+            21
+          ],
+          [
+            6,
+            3,
+            8,
+            234
+          ]
+        ],
+        "per_class": {
+          "Class 0: Ambient/Weather": {
+            "precision": 0.7753,
+            "recall": 0.69,
+            "f1": 0.7302,
+            "support": 200
+          },
+          "Class 1: Biological/Avian": {
+            "precision": 0.7326,
+            "recall": 0.7697,
+            "f1": 0.7507,
+            "support": 178
+          },
+          "Class 2: Machinery/Vehicle": {
+            "precision": 0.6557,
+            "recall": 0.6349,
+            "f1": 0.6452,
+            "support": 189
+          },
+          "Class 3: Multi-Rotor Drone": {
+            "precision": 0.8667,
+            "recall": 0.9323,
+            "f1": 0.8983,
+            "support": 251
+          }
+        }
+      }
+    },
+    "EXP_EDGE_MLP_FP32": {
+      "val": {
+        "accuracy": 0.847,
+        "balanced_accuracy": 0.8354,
+        "macro_f1": 0.8367,
+        "weighted_f1": 0.8473,
+        "drone_roc_auc": 0.9877,
+        "ece_10bin": 0.0511,
+        "multiclass_brier": 0.237,
+        "confusion_matrix": [
+          [
+            171,
+            3,
+            23,
+            2
+          ],
+          [
+            22,
+            131,
+            22,
+            2
+          ],
+          [
+            17,
+            13,
+            151,
+            8
+          ],
+          [
+            6,
+            2,
+            7,
+            250
+          ]
+        ],
+        "per_class": {
+          "Class 0: Ambient/Weather": {
+            "precision": 0.7917,
+            "recall": 0.8593,
+            "f1": 0.8241,
+            "support": 199
+          },
+          "Class 1: Biological/Avian": {
+            "precision": 0.8792,
+            "recall": 0.7401,
+            "f1": 0.8037,
+            "support": 177
+          },
+          "Class 2: Machinery/Vehicle": {
+            "precision": 0.7438,
+            "recall": 0.7989,
+            "f1": 0.7704,
+            "support": 189
+          },
+          "Class 3: Multi-Rotor Drone": {
+            "precision": 0.9542,
+            "recall": 0.9434,
+            "f1": 0.9488,
+            "support": 265
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.7873,
+        "balanced_accuracy": 0.7759,
+        "macro_f1": 0.7757,
+        "weighted_f1": 0.788,
+        "drone_roc_auc": 0.9797,
+        "ece_10bin": 0.0509,
+        "multiclass_brier": 0.3008,
+        "confusion_matrix": [
+          [
+            161,
+            15,
+            22,
+            2
+          ],
+          [
+            17,
+            129,
+            32,
+            0
+          ],
+          [
+            28,
+            26,
+            125,
+            10
+          ],
+          [
+            10,
+            4,
+            8,
+            229
+          ]
+        ],
+        "per_class": {
+          "Class 0: Ambient/Weather": {
+            "precision": 0.7454,
+            "recall": 0.805,
+            "f1": 0.774,
+            "support": 200
+          },
+          "Class 1: Biological/Avian": {
+            "precision": 0.7414,
+            "recall": 0.7247,
+            "f1": 0.733,
+            "support": 178
+          },
+          "Class 2: Machinery/Vehicle": {
+            "precision": 0.6684,
+            "recall": 0.6614,
+            "f1": 0.6649,
+            "support": 189
+          },
+          "Class 3: Multi-Rotor Drone": {
+            "precision": 0.9502,
+            "recall": 0.9124,
+            "f1": 0.9309,
+            "support": 251
+          }
+        }
+      }
+    },
+    "EXP_EDGE_MLP_INT8": {
+      "val": {
+        "accuracy": 0.8386,
+        "balanced_accuracy": 0.827,
+        "macro_f1": 0.828,
+        "weighted_f1": 0.8392,
+        "drone_roc_auc": 0.9873,
+        "ece_10bin": 0.0436,
+        "multiclass_brier": 0.2381,
+        "confusion_matrix": [
+          [
+            170,
+            3,
+            25,
+            1
+          ],
+          [
+            22,
+            131,
+            22,
+            2
+          ],
+          [
+            19,
+            15,
+            147,
+            8
+          ],
+          [
+            7,
+            3,
+            7,
+            248
+          ]
+        ],
+        "per_class": {
+          "Class 0: Ambient/Weather": {
+            "precision": 0.7798,
+            "recall": 0.8543,
+            "f1": 0.8153,
+            "support": 199
+          },
+          "Class 1: Biological/Avian": {
+            "precision": 0.8618,
+            "recall": 0.7401,
+            "f1": 0.7964,
+            "support": 177
+          },
+          "Class 2: Machinery/Vehicle": {
+            "precision": 0.7313,
+            "recall": 0.7778,
+            "f1": 0.7538,
+            "support": 189
+          },
+          "Class 3: Multi-Rotor Drone": {
+            "precision": 0.9575,
+            "recall": 0.9358,
+            "f1": 0.9466,
+            "support": 265
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.7836,
+        "balanced_accuracy": 0.7724,
+        "macro_f1": 0.7719,
+        "weighted_f1": 0.7842,
+        "drone_roc_auc": 0.9794,
+        "ece_10bin": 0.0444,
+        "multiclass_brier": 0.3012,
+        "confusion_matrix": [
+          [
+            163,
+            14,
+            21,
+            2
+          ],
+          [
+            17,
+            129,
+            32,
+            0
+          ],
+          [
+            29,
+            28,
+            122,
+            10
+          ],
+          [
+            12,
+            4,
+            8,
+            227
+          ]
+        ],
+        "per_class": {
+          "Class 0: Ambient/Weather": {
+            "precision": 0.7376,
+            "recall": 0.815,
+            "f1": 0.7743,
+            "support": 200
+          },
+          "Class 1: Biological/Avian": {
+            "precision": 0.7371,
+            "recall": 0.7247,
+            "f1": 0.7309,
+            "support": 178
+          },
+          "Class 2: Machinery/Vehicle": {
+            "precision": 0.6667,
+            "recall": 0.6455,
+            "f1": 0.6559,
+            "support": 189
+          },
+          "Class 3: Multi-Rotor Drone": {
+            "precision": 0.9498,
+            "recall": 0.9044,
+            "f1": 0.9265,
+            "support": 251
+          }
+        }
+      }
+    }
+  },
+  "mlp_training": {
+    "epochs_run": 35,
+    "best_val_loss": 0.4836,
+    "train_duration_sec": 10.61,
+    "trainable_params": 4932
+  },
+  "export_and_quantization": {
+    "keras_path": "C:\\AeroSentry_Final\\artifacts\\models\\acoustic_v2\\aerosentry_acoustic_mlp_v2.keras",
+    "fp32_tflite_path": "C:\\AeroSentry_Final\\artifacts\\models\\acoustic_v2\\aerosentry_acoustic_fp32_v2.tflite",
+    "int8_tflite_path": "C:\\AeroSentry_Final\\artifacts\\models\\acoustic_v2\\aerosentry_acoustic_int8_v2.tflite",
+    "fp32_size_kb": 21.4,
+    "int8_size_kb": 7.93,
+    "int8_in_scale": 0.0644792839884758,
+    "int8_in_zp": -31,
+    "int8_out_scale": 0.00390625,
+    "int8_out_zp": -128,
+    "measured_host_int8_latency_ms": 0.0529,
+    "fp32_int8_test_agreement": 0.9878
+  },
+  "lodmo_generalization": {
+    "train_bebop_1_test_membo_1": {
+      "seen_drone": "bebop_1",
+      "unseen_drone": "membo_1",
+      "unseen_drone_clips": 664,
+      "nondrone_test_clips": 567,
+      "models": {
+        "LogisticRegression": {
+          "unseen_drone_recall": 0.2003,
+          "nondrone_false_positive_rate": 0.0511
+        },
+        "RBF_SVM": {
+          "unseen_drone_recall": 0.1777,
+          "nondrone_false_positive_rate": 0.0282
+        },
+        "Edge_MLP_FP32": {
+          "unseen_drone_recall": 0.2877,
+          "nondrone_false_positive_rate": 0.0282
+        }
+      }
+    },
+    "train_membo_1_test_bebop_1": {
+      "seen_drone": "membo_1",
+      "unseen_drone": "bebop_1",
+      "unseen_drone_clips": 666,
+      "nondrone_test_clips": 567,
+      "models": {
+        "LogisticRegression": {
+          "unseen_drone_recall": 0.2417,
+          "nondrone_false_positive_rate": 0.0423
+        },
+        "RBF_SVM": {
+          "unseen_drone_recall": 0.2222,
+          "nondrone_false_positive_rate": 0.0141
+        },
+        "Edge_MLP_FP32": {
+          "unseen_drone_recall": 0.2117,
+          "nondrone_false_positive_rate": 0.0265
+        }
+      }
+    }
+  },
+  "calibrated_snr_stress_test": {
+    "num_heldout_test_clips": 160,
+    "snr_db_levels": [
+      -10,
+      -5,
+      0,
+      5,
+      10,
+      15,
+      20,
+      999
+    ],
+    "rbf_svm_macro_f1": [
+      0.2187,
+      0.2524,
+      0.2545,
+      0.3583,
+      0.4966,
+      0.6262,
+      0.6757,
+      0.7229
+    ],
+    "edge_mlp_macro_f1": [
+      0.211,
+      0.221,
+      0.2388,
+      0.4001,
+      0.5464,
+      0.6078,
+      0.6597,
+      0.7478
+    ],
+    "edge_mlp_accuracy": [
+      0.3187,
+      0.3438,
+      0.3563,
+      0.4437,
+      0.5687,
+      0.6188,
+      0.6687,
+      0.75
+    ],
+    "edge_mlp_drone_recall": [
+      0.75,
+      0.975,
+      1.0,
+      0.95,
+      0.975,
+      0.925,
+      0.95,
+      0.95
+    ]
+  }
+}

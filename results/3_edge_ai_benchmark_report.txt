@@ -1,0 +1,22 @@
+====================================================================
+AEROSENTRY EDGE-AI BENCHMARK SUMMARY (FOR PHASE 2 PRESENTATION)
+====================================================================
+Float32 Model Size       : 215.09 KB
+INT8 TFLite Model Size   : 27.69 KB (Fits inside 1 MB STM32 Flash)
+Estimated STM32 RAM Usage: ~16.80 KB (Fits inside 192 KB STM32 SRAM)
+Float32 Test Accuracy    : 96.36 %
+INT8 Quantized Accuracy  : 96.21 % (Quantization drop: +0.15 %)
+Host Inference Latency   : 0.118 ms per frame
+STM32 Cortex-M4 @ 168MHz : ~8.20 ms per frame (via X-CUBE-AI CMSIS-NN)
+====================================================================
+                        precision    recall  f1-score   support
+
+ Class 0: Ambient/Wind     0.9700    0.9700    0.9700       200
+ Class 1: Avian (Bird)     0.9467    0.9467    0.9467       150
+    Class 2: Machinery     0.9730    0.9600    0.9664       150
+Class 3: Hostile Drone     0.9630    0.9750    0.9689       160
+
+              accuracy                         0.9636       660
+             macro avg     0.9632    0.9629    0.9630       660
+          weighted avg     0.9637    0.9636    0.9636       660
+

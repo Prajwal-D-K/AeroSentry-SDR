@@ -1,0 +1,250 @@
+{
+  "esc50": {
+    "exists": true,
+    "total_rows": 2000,
+    "columns": [
+      "filename",
+      "fold",
+      "target",
+      "category",
+      "esc10",
+      "src_file",
+      "take"
+    ],
+    "selected_rows": 600,
+    "class_counts": {
+      "0": 200,
+      "1": 200,
+      "2": 200
+    },
+    "unique_src_files": 435,
+    "fold_distribution": {
+      "1": 120,
+      "2": 120,
+      "3": 120,
+      "4": 120,
+      "5": 120
+    },
+    "missing_audio_count": 0,
+    "duplicate_md5_count": 0,
+    "silent_file_count": 0,
+    "clipped_file_count": 120,
+    "median_rms_by_class": {
+      "0": 0.08773,
+      "1": 0.07236,
+      "2": 0.11782
+    }
+  },
+  "drone_audio_multiclass": {
+    "exists": true,
+    "subfolders": {
+      "bebop_1": {
+        "total_wavs": 666,
+        "checked_wavs": 666,
+        "sample_filenames": [
+          "B_S2_D1_067-bebop_000_.wav",
+          "B_S2_D1_067-bebop_001_.wav",
+          "B_S2_D1_067-bebop_002_.wav",
+          "B_S2_D1_067-bebop_003_.wav",
+          "B_S2_D1_067-bebop_004_.wav",
+          "B_S2_D1_068-bebop_000_.wav",
+          "B_S2_D1_068-bebop_001_.wav",
+          "B_S2_D1_068-bebop_002_.wav",
+          "B_S2_D1_068-bebop_003_.wav",
+          "B_S2_D1_068-bebop_004_.wav"
+        ],
+        "unique_inferred_sessions": 134,
+        "top_10_session_sizes": [
+          [
+            "B_S2_D1_067-bebop",
+            5
+          ],
+          [
+            "B_S2_D1_068-bebop",
+            5
+          ],
+          [
+            "B_S2_D1_069-bebop",
+            5
+          ],
+          [
+            "B_S2_D1_070-bebop",
+            5
+          ],
+          [
+            "B_S2_D1_071-bebop",
+            5
+          ],
+          [
+            "B_S2_D1_072-bebop",
+            5
+          ],
+          [
+            "B_S2_D1_073-bebop",
+            5
+          ],
+          [
+            "B_S2_D1_074-bebop",
+            5
+          ],
+          [
+            "B_S2_D1_075-bebop",
+            5
+          ],
+          [
+            "B_S2_D1_076-bebop",
+            5
+          ]
+        ],
+        "sample_rates": {
+          "16000": 666
+        },
+        "duration_min_sec": 0.772,
+        "duration_max_sec": 1.024,
+        "median_rms": 0.08415,
+        "duplicate_md5_in_checked": 0,
+        "silent_in_checked": 0,
+        "clipped_in_checked": 7,
+        "read_errors": 0
+      },
+      "membo_1": {
+        "total_wavs": 666,
+        "checked_wavs": 666,
+        "sample_filenames": [
+          "extra_membo_D2_2000.wav",
+          "extra_membo_D2_2001.wav",
+          "extra_membo_D2_2002.wav",
+          "extra_membo_D2_2003.wav",
+          "extra_membo_D2_2004.wav",
+          "extra_membo_D2_2005.wav",
+          "extra_membo_D2_2006.wav",
+          "extra_membo_D2_2007.wav",
+          "extra_membo_D2_2008.wav",
+          "extra_membo_D2_2009.wav"
+        ],
+        "unique_inferred_sessions": 123,
+        "top_10_session_sizes": [
+          [
+            "extra_membo_D2",
+            56
+          ],
+          [
+            "Membo_0_000-membo",
+            5
+          ],
+          [
+            "Membo_0_001-membo",
+            5
+          ],
+          [
+            "Membo_0_002-membo",
+            5
+          ],
+          [
+            "Membo_0_003-membo",
+            5
+          ],
+          [
+            "Membo_0_004-membo",
+            5
+          ],
+          [
+            "Membo_0_005-membo",
+            5
+          ],
+          [
+            "Membo_0_006-membo",
+            5
+          ],
+          [
+            "Membo_0_007-membo",
+            5
+          ],
+          [
+            "Membo_0_008-membo",
+            5
+          ]
+        ],
+        "sample_rates": {
+          "16000": 666
+        },
+        "duration_min_sec": 0.6499,
+        "duration_max_sec": 1.024,
+        "median_rms": 0.0315,
+        "duplicate_md5_in_checked": 0,
+        "silent_in_checked": 2,
+        "clipped_in_checked": 2,
+        "read_errors": 0
+      },
+      "unknown": {
+        "total_wavs": 10372,
+        "checked_wavs": 600,
+        "sample_filenames": [
+          "1-100032-A-00.wav",
+          "1-100032-A-01.wav",
+          "1-100032-A-02.wav",
+          "1-100032-A-03.wav",
+          "1-100032-A-04.wav",
+          "1-100038-A-140.wav",
+          "1-100038-A-141.wav",
+          "1-100038-A-142.wav",
+          "1-100038-A-143.wav",
+          "1-100038-A-144.wav"
+        ],
+        "unique_inferred_sessions": 2371,
+        "top_10_session_sizes": [
+          [
+            "1-7973-A",
+            6
+          ],
+          [
+            "1-100032-A",
+            5
+          ],
+          [
+            "1-100038-A",
+            5
+          ],
+          [
+            "1-100210-A",
+            5
+          ],
+          [
+            "1-100210-B",
+            5
+          ],
+          [
+            "1-101296-A",
+            5
+          ],
+          [
+            "1-101296-B",
+            5
+          ],
+          [
+            "1-101336-A",
+            5
+          ],
+          [
+            "1-101404-A",
+            5
+          ],
+          [
+            "1-103298-A",
+            5
+          ]
+        ],
+        "sample_rates": {
+          "16000": 600
+        },
+        "duration_min_sec": 0.743,
+        "duration_max_sec": 4.992,
+        "median_rms": 0.05236,
+        "duplicate_md5_in_checked": 38,
+        "silent_in_checked": 47,
+        "clipped_in_checked": 74,
+        "read_errors": 0
+      }
+    }
+  }
+}
