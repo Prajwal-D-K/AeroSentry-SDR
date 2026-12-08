@@ -18,3 +18,5 @@ firmware/Drivers/
 *.bin
 *.hex
 *.map
+
+.venv/

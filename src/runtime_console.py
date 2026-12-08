@@ -157,10 +157,10 @@ def load_heldout_test_clip(df_test, class_id: int, pick_idx: int = 0) -> np.ndar
     """Loads a real 1.0 s 16 kHz waveform strictly from the held-out TEST split."""
     import soundfile as sf
 
-    sub = df_test[df_test["label"] == class_id].reset_index(drop=True)
+    sub = [r for r in df_test if int(r["label"]) == class_id]
     if len(sub) == 0:
         raise ValueError(f"No held-out test clips found for class {class_id}")
-    row = sub.iloc[pick_idx % len(sub)]
+    row = sub[pick_idx % len(sub)]
     fpath = DATASETS_DIR / row["original_file"]
     y, sr = sf.read(str(fpath), dtype="float32")
     if y.ndim > 1:
@@ -177,12 +177,12 @@ def run_simulation_session(steps: int = 24, log_path: Optional[Path] = None) -> 
     Runs end-to-end SIMULATION MODE strictly on held-out TEST waveforms through:
       Real INT8 TFLite -> Real Regularized GCC-PHAT -> Real 4-State EKF -> Real Fusion -> CRC-8 $CMD.
     """
-    import pandas as pd
+    import csv
 
     if not MANIFEST_PATH.exists():
         raise FileNotFoundError(f"Missing manifest: {MANIFEST_PATH}")
-    df = pd.read_csv(MANIFEST_PATH)
-    df_test = df[df["split"] == "test"].copy()
+    with open(MANIFEST_PATH, newline="", encoding="utf-8") as f:
+        df_test = [r for r in csv.DictReader(f) if r.get("split") == "test"]
 
     clf = AcousticInt8Classifier()
     fusion = AeroSentryFusionEngine(drone_prob_threshold=0.75, max_bearing_disagreement_deg=25.0)
