@@ -313,7 +313,7 @@ def load_heldout_test_clip(df_test, class_id: int, pick_idx: int = 0) -> np.ndar
     else:
         sr = SAMPLE_RATE
         n_synth = sr * 10
-    t = np.arange(n_synth, dtype=np.float32) / sr
+        t = np.arange(n_synth, dtype=np.float32) / sr
         rng = np.random.default_rng(int(class_id) * 100 + int(pick_idx))
         if int(class_id) == 3:
             y = (0.35 * np.sin(2 * np.pi * 180 * t) + 0.25 * np.sin(2 * np.pi * 360 * t) + 0.15 * np.sin(2 * np.pi * 540 * t) + 0.05 * rng.standard_normal(n_synth)).astype(np.float32)
